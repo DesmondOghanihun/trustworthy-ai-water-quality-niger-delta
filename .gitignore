@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials (CRITICAL — never commit this)
+.env
+
+# Large satellite products — reviewers re-download via script
+data/satellite/raw/*.SAFE/
+data/satellite/raw/*.zip
+
+# Saved models are small enough to commit; keep them if < 100 MB total
+# If total size exceeds 100 MB, uncomment:
+# outputs/models/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temporary files
+*.tmp
+*.log
+*.docx
